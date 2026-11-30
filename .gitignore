@@ -1,0 +1,13 @@
+*.exe
+*.zip
+*.ini
+*.download
+*.pending.exe
+*.pending.txt
+*.apply.exe
+*.previous
+*.update-error.txt
+nox-release.txt
+assets/nox_wallpaper.png
+verify/
+dist/
